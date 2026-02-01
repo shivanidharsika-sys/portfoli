@@ -1,0 +1,8 @@
+{
+  "name": "Shivani. Portfolio",
+  "description": "A high-end, dark-themed developer portfolio featuring AI-powered chat interaction, smooth animations, and a sleek project showcase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
